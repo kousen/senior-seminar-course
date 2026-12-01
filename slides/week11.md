@@ -118,7 +118,8 @@ Section 02 did not meet last week and has seen none of Chapter 8: start at "Ampl
 
 ---
 layout: image-right
-image: /images/douglas-adams-2000.jpg
+image: /images/marvin-2005.jpg
+backgroundSize: contain
 class: text-sm
 ---
 
@@ -139,7 +140,7 @@ The Guide itself has two words on the cover, in large friendly letters: <strong>
 </div>
 
 <!--
-Photo is Douglas Adams in 2000, not Marvin. Marvin is a prototype of the Sirius Cybernetics Corporation's "Genuine People Personalities." Ties to Chapter 8: hop down from your tower; signal and noise. The computer is Deep Thought.
+Image is Marvin from the 2005 film (voiced by Alan Rickman). Marvin is a prototype of the Sirius Cybernetics Corporation's "Genuine People Personalities." Ties to Chapter 8: hop down from your tower; signal and noise. The computer is Deep Thought.
 -->
 
 ---
@@ -873,4 +874,4 @@ layout: center
 class: text-sm
 ---
 
-**Image credits.** Douglas Adams in San Francisco, March 2000, John Johnson, CC BY 2.0, via Wikimedia Commons. *The Tower of Babel* (Vienna), Pieter Bruegel the Elder, 1563, public domain. Lincoln at Gettysburg, November 19, 1863, attributed to Mathew Brady's studio, National Archives, public domain. Barbara McClintock in her laboratory, 1947, Smithsonian Institution Archives, public domain. Leonard Bernstein, 1971, Marion S. Trikosko, Library of Congress, public domain. President Kennedy addressing Congress, May 25, 1961, NASA, public domain. Enron Code of Ethics, FBI, public domain. Martin Luther King, Jr. at the March on Washington, August 28, 1963, Rowland Scherman, National Archives, public domain. *The Emperor's New Clothes*, Vilhelm Pedersen, 1849, public domain. Martha Graham and Bertram Ross, 1961, Carl Van Vechten, Library of Congress, public domain. Wolfgang Amadeus Mozart, posthumous portrait by Barbara Krafft, 1819, public domain. Ludwig van Beethoven, Joseph Karl Stieler, 1820, public domain. Diagrams drawn for this course.
+**Image credits.** Marvin, publicity image from *The Hitchhiker's Guide to the Galaxy* (2005), Touchstone Pictures / Spyglass Entertainment, used for commentary. *The Tower of Babel* (Vienna), Pieter Bruegel the Elder, 1563, public domain. Lincoln at Gettysburg, November 19, 1863, attributed to Mathew Brady's studio, National Archives, public domain. Barbara McClintock in her laboratory, 1947, Smithsonian Institution Archives, public domain. Leonard Bernstein, 1971, Marion S. Trikosko, Library of Congress, public domain. President Kennedy addressing Congress, May 25, 1961, NASA, public domain. Enron Code of Ethics, FBI, public domain. Martin Luther King, Jr. at the March on Washington, August 28, 1963, Rowland Scherman, National Archives, public domain. *The Emperor's New Clothes*, Vilhelm Pedersen, 1849, public domain. Martha Graham and Bertram Ross, 1961, Carl Van Vechten, Library of Congress, public domain. Wolfgang Amadeus Mozart, posthumous portrait by Barbara Krafft, 1819, public domain. Ludwig van Beethoven, Joseph Karl Stieler, 1820, public domain. Diagrams drawn for this course.
