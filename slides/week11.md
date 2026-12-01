@@ -62,7 +62,6 @@ layout: center
 <!--
 Section 01 stopped last week after "Reduce what is on the slide"; pick up at "Balance the emotion" / "Host a screening with honest critics".
 Section 02 did not meet last week and has seen none of Chapter 8: start at "Amplify the signal".
-Corrections from last week, if you want them: Sonny is the film's own character, not one of Asimov's (the novels' robot partner is R. Daneel Olivaw); Barbara McClintock received her Nobel in person, in 1983.
 -->
 
 ---
@@ -110,7 +109,7 @@ Corrections from last week, if you want them: Sonny is the film's own character,
 
 <div class="grid grid-cols-2 gap-6 text-sm mt-4">
 <div class="callout amber">
-<strong>Not on the sheet:</strong> Nestling (AJ, Kuany, Abdel), Liu, Jeev. Three pitches, and December 8 is full in both sections. We find the slots before you leave today: a fourth talk on December 8 in each section if that is what it takes.
+<strong>Not on the sheet:</strong> Nestling (AJ, Kuany, Abdel), Liu, Jeev. Three pitches. December 8 is full in both sections, and one slot is open today in Section 02. Twelve slots went unused on November 17 and 24. See me after class.
 </div>
 <div class="callout">
 <strong>Presenting today:</strong> you have two weeks and this room's feedback before the conference. <strong>Presenting December 8:</strong> you have eight days. Screen it with someone first.
@@ -862,7 +861,7 @@ layout: center
 
 # For next time
 
-- **December 8 presenters:** Patrick; Zoe, Kayla and Sean; Sarah and Shane; Sloane; Shamsher; Noella and Gabi; and whoever we just added. **Last talk day.**
+- **December 8 presenters:** Patrick; Zoe, Kayla and Sean; Sarah and Shane; Sloane; Shamsher; Noella and Gabi. **Last talk day.**
 - **Presented today?** Slides to Moodle now; **Post-mortem 2** by December 8.
 - **One-page project summary,** one per team, due **Tuesday, December 8, end of the day.** Start from the example on Moodle.
 - **Spring registration:** CPSC 404 PIN by email, CPSC 499 by the Special Registration form.
