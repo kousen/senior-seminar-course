@@ -118,7 +118,7 @@ Section 02 did not meet last week and has seen none of Chapter 8: start at "Ampl
 
 ---
 layout: image-right
-image: ./images/douglas-adams-2000.jpg
+image: /images/douglas-adams-2000.jpg
 class: text-sm
 ---
 
@@ -206,7 +206,7 @@ class: text-center
 
 ---
 layout: image-right
-image: ./images/babel-bruegel.jpg
+image: /images/babel-bruegel.jpg
 class: text-sm
 ---
 
@@ -224,7 +224,7 @@ class: text-sm
 
 ---
 layout: image-right
-image: ./images/mcclintock-1947.jpg
+image: /images/mcclintock-1947.jpg
 class: text-sm
 ---
 
@@ -241,7 +241,7 @@ class: text-sm
 
 ---
 layout: image-right
-image: ./images/lincoln-gettysburg.jpg
+image: /images/lincoln-gettysburg.jpg
 class: text-sm
 ---
 
@@ -391,7 +391,7 @@ Duarte's test: can the room take in the slide in under three seconds and come ba
 
 ---
 layout: image-right
-image: ./images/bernstein-1971.jpg
+image: /images/bernstein-1971.jpg
 class: text-sm
 ---
 
@@ -452,7 +452,7 @@ class: text-center
 
 ---
 layout: image-right
-image: ./images/jfk-congress-1961.jpg
+image: /images/jfk-congress-1961.jpg
 ---
 
 # Changing the world is hard
@@ -502,7 +502,7 @@ Yours is already a series. Same project, five rooms, five chances to get better 
 
 ---
 layout: image-right
-image: ./images/enron-code-of-ethics.jpg
+image: /images/enron-code-of-ethics.jpg
 ---
 
 # Don't use presentations for evil
@@ -562,7 +562,7 @@ Two failures, not one: the confident deck that carried a lie, and the timid deck
 
 ---
 layout: image-right
-image: ./images/mlk-march-1963.jpg
+image: /images/mlk-march-1963.jpg
 ---
 
 # Case study: Martin Luther King, Jr.
@@ -601,7 +601,7 @@ August 28, 1963, the steps of the Lincoln Memorial, the March on Washington.
 
 ---
 layout: image-right
-image: ./images/emperor-new-clothes.jpg
+image: /images/emperor-new-clothes.jpg
 backgroundSize: contain
 ---
 
@@ -627,7 +627,7 @@ A post-mortem that says "nobody laughed, and here is why" is transparency on pap
 
 ---
 layout: image-right
-image: ./images/graham-ross-1961.jpg
+image: /images/graham-ross-1961.jpg
 ---
 
 # Case study: Martha Graham
@@ -719,7 +719,7 @@ class: text-center
 
 ---
 layout: image-right
-image: ./images/mozart-krafft.jpg
+image: /images/mozart-krafft.jpg
 ---
 
 # Mozart: be flexible within the form
@@ -775,7 +775,7 @@ Every Round 1 talk in this room had a beginning, a middle and an end. No two sou
 
 ---
 layout: image-right
-image: ./images/beethoven-stieler.jpg
+image: /images/beethoven-stieler.jpg
 ---
 
 # See it, and you hear it
